@@ -1,1 +1,19 @@
 
+[
+  {
+    "id": "fox_001",
+    "name": "Renard roux",
+    "rarity": "common",
+    "series": "sauvage",
+    "number": 1,
+    "image": "cards/renard.png"
+  },
+  {
+    "id": "wolf_001",
+    "name": "Loup gris",
+    "rarity": "rare",
+    "series": "sauvage",
+    "number": 2,
+    "image": "cards/loup.png"
+  }
+]
