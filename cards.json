@@ -1,19 +1,114 @@
-
 [
   {
     "id": "fox_001",
     "name": "Renard roux",
     "rarity": "common",
-    "series": "sauvage",
+    "series": "foret",
     "number": 1,
     "image": "cards/renard.png"
   },
   {
     "id": "wolf_001",
     "name": "Loup gris",
-    "rarity": "rare",
-    "series": "sauvage",
+    "rarity": "common",
+    "series": "foret",
     "number": 2,
     "image": "cards/loup.png"
+  },
+  {
+    "id": "deer_001",
+    "name": "Cerf élaphe",
+    "rarity": "common",
+    "series": "foret",
+    "number": 3,
+    "image": "cards/cerf.png"
+  },
+  {
+    "id": "hedgehog_001",
+    "name": "Hérisson",
+    "rarity": "common",
+    "series": "foret",
+    "number": 4,
+    "image": "cards/herisson.png"
+  },
+  {
+    "id": "squirrel_001",
+    "name": "Écureuil roux",
+    "rarity": "common",
+    "series": "foret",
+    "number": 5,
+    "image": "cards/ecureuil.png"
+  },
+  {
+    "id": "lynx_001",
+    "name": "Lynx boréal",
+    "rarity": "elite",
+    "series": "foret",
+    "number": 6,
+    "image": "cards/lynx.png"
+  },
+  {
+    "id": "badger_001",
+    "name": "Blaireau européen",
+    "rarity": "uncommon",
+    "series": "foret",
+    "number": 7,
+    "image": "cards/blaireau.png"
+  },
+  {
+    "id": "boar_001",
+    "name": "Sanglier",
+    "rarity": "uncommon",
+    "series": "foret",
+    "number": 8,
+    "image": "cards/sanglier.png"
+  },
+  {
+    "id": "owl_001",
+    "name": "Grand-duc d'Europe",
+    "rarity": "elite",
+    "series": "foret",
+    "number": 9,
+    "image": "cards/hibou.png"
+  },
+  {
+    "id": "marten_001",
+    "name": "Martre des pins",
+    "rarity": "uncommon",
+    "series": "foret",
+    "number": 10,
+    "image": "cards/martre.png"
+  },
+  {
+    "id": "fox_ex_001",
+    "name": "Renard roux",
+    "rarity": "ex",
+    "series": "foret",
+    "number": 11,
+    "image": "cards/renard-ex.png"
+  },
+  {
+    "id": "deer_elite_001",
+    "name": "Cerf élaphe",
+    "rarity": "elite",
+    "series": "foret",
+    "number": 12,
+    "image": "cards/cerf-elite.png"
+  },
+  {
+    "id": "hedgehog_elite_001",
+    "name": "Hérisson",
+    "rarity": "elite",
+    "series": "foret",
+    "number": 13,
+    "image": "cards/herisson-elite.png"
+  },
+  {
+    "id": "owl_fullart_001",
+    "name": "Grand-duc d'Europe",
+    "rarity": "full_art",
+    "series": "foret",
+    "number": 14,
+    "image": "cards/hibou-full-art.png"
   }
 ]
