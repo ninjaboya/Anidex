@@ -17,7 +17,7 @@
   },
   {
     "id": "3",
-    "name": "Cerf élaphe",
+    "name": "Red Deer",
     "rarity": "common",
     "series": "forest",
     "number": 3,
@@ -25,7 +25,7 @@
   },
   {
     "id": "4",
-    "name": "Hérisson",
+    "name": "Hedgehog",
     "rarity": "common",
     "series": "forest",
     "number": 4,
@@ -41,7 +41,7 @@
   },
   {
     "id": "6",
-    "name": "Lynx boréal",
+    "name": "Eurasian lynx",
     "rarity": "elite",
     "series": "forest",
     "number": 6,
@@ -49,7 +49,7 @@
   },
   {
     "id": "7",
-    "name": "Blaireau européen",
+    "name": "European badger",
     "rarity": "uncommon",
     "series": "forest",
     "number": 7,
@@ -57,7 +57,7 @@
   },
   {
     "id": "8",
-    "name": "Sanglier",
+    "name": "Wild Boar",
     "rarity": "uncommon",
     "series": "forest",
     "number": 8,
@@ -65,7 +65,7 @@
   },
   {
     "id": "9",
-    "name": "Grand-duc d'Europe",
+    "name": "Eurasian Eagle-Owl",
     "rarity": "elite",
     "series": "forest",
     "number": 9,
@@ -73,7 +73,7 @@
   },
   {
     "id": "10",
-    "name": "Martre des pins",
+    "name": "Pine marten",
     "rarity": "uncommon",
     "series": "forest",
     "number": 10,
@@ -89,7 +89,7 @@
   },
   {
     "id": "12",
-    "name": "Cerf élaphe",
+    "name": "Red Deer",
     "rarity": "elite",
     "series": "forest",
     "number": 12,
@@ -97,7 +97,7 @@
   },
   {
     "id": "13",
-    "name": "Hérisson",
+    "name": "Hedgehog",
     "rarity": "elite",
     "series": "forest",
     "number": 13,
@@ -105,7 +105,7 @@
   },
   {
     "id": "14",
-    "name": "Grand-duc d'Europe",
+    "name": "Eurasian Eagle-Owl",
     "rarity": "full_art",
     "series": "forest",
     "number": 14,
