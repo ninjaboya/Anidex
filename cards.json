@@ -110,5 +110,85 @@
     "series": "forest",
     "number": 14,
     "image": "cards/hibou-full-art.png"
+  },
+  {
+    "id": "15",
+    "name": "Clownfish",
+    "rarity": "common",
+    "series": "ocean",
+    "number": 15,
+    "image": "cards/clownfish.jpg"
+  },
+  {
+    "id": "16",
+    "name": "Starfish",
+    "rarity": "common",
+    "series": "ocean",
+    "number": 16,
+    "image": "cards/starfish.jpg"
+  },
+  {
+    "id": "17",
+    "name": "Seahorse",
+    "rarity": "uncommon",
+    "series": "ocean",
+    "number": 17,
+    "image": "cards/seahorse.jpg"
+  },
+  {
+    "id": "18",
+    "name": "Green Sea Turtle",
+    "rarity": "uncommon",
+    "series": "ocean",
+    "number": 18,
+    "image": "cards/green-turtle.jpg"
+  },
+  {
+    "id": "19",
+    "name": "Bottlenose Dolphin",
+    "rarity": "elite",
+    "series": "ocean",
+    "number": 19,
+    "image": "cards/bottlenose-dolphin.jpg"
+  },
+  {
+    "id": "20",
+    "name": "Giant Pacific Octopus",
+    "rarity": "elite",
+    "series": "ocean",
+    "number": 20,
+    "image": "cards/giant-pacific-octopus.jpg"
+  },
+  {
+    "id": "21",
+    "name": "Manta Ray",
+    "rarity": "rare",
+    "series": "ocean",
+    "number": 21,
+    "image": "cards/manta-ray.jpg"
+  },
+  {
+    "id": "22",
+    "name": "Great White Shark",
+    "rarity": "ex",
+    "series": "ocean",
+    "number": 22,
+    "image": "cards/white-shark.jpg"
+  },
+  {
+    "id": "23",
+    "name": "Humpback Whale",
+    "rarity": "full_art",
+    "series": "ocean",
+    "number": 23,
+    "image": "cards/humpback-whale.jpg"
+  },
+  {
+    "id": "24",
+    "name": "Orca",
+    "rarity": "gold",
+    "series": "ocean",
+    "number": 24,
+    "image": "cards/orca-gold.jpg"
   }
 ]
