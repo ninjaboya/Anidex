@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cosmic",
+    "name": "Cosmic",
+    "price": 25000,
+    "background": "decos/cosmic.jpg"
+  },
+  {
+    "id": "dark_forest",
+    "name": "Dark Forest",
+    "price": 15000,
+    "background": "decos/dark_forest.jpg"
+  },
+  {
+    "id": "fire",
+    "name": "Fire",
+    "price": 35000,
+    "background": "decos/fire.jpg"
+  },
+  {
+    "id": "golden",
+    "name": "Golden",
+    "price": 60000,
+    "background": "decos/golden.jpg"
+  },
+  {
+    "id": "ocean",
+    "name": "Ocean",
+    "price": 5000,
+    "background": "decos/ocean.jpg"
+  }
+]
